@@ -441,6 +441,23 @@ body{background-image:var(--grain)}
 .ladder.two .rung p{font-size:1.06rem}
 .rung .ticks{margin-block:2px 8px}
 @media (max-width:900px){.ladder.two{grid-template-columns:minmax(0,1fr)}}
+
+/* 14 Dec: white in place of cream, a larger name in the top bar, no frame around the opening section */
+:root{--cream:#FFFFFF;--paper:#F2F4F7;--grain:none;--line:rgba(20,27,48,.2);--me-ink-2:#F7DCDF;--on-dark-2:#CDD2DE;--promise-ink-2:var(--on-dark-2);--foot-ink:var(--on-dark-2)}
+.hero-sub,.micro,.sec-fit .stage.is-gap p{color:var(--on-dark-2)}
+.rung.is-main{--card-ink-2:var(--on-dark-2)}
+.sec-fit{--ink-2:var(--on-dark-2);--line:rgba(255,255,255,.28)}
+.start{border-top-color:rgba(255,255,255,.3)}
+.ib{--ib-cream:var(--paper)}
+.brand{flex:none}
+.brand-name{font-size:clamp(2.3rem,3.6vw,3.1rem);letter-spacing:.05em;white-space:nowrap}
+.brand-role{font-size:.62rem;max-width:215px}
+.head-row{min-height:88px;padding-block:10px}
+.sec[id],.ib[id]{scroll-margin-top:96px}
+.hero-frame{border:0;outline:0;padding:clamp(26px,4.2vw,56px) 0 clamp(22px,3.2vw,40px)}
+@media (max-width:1120px){.brand-role{max-width:none}}
+@media (max-width:720px){.head-row{min-height:76px;padding-block:8px}}
+@media (max-width:520px){.hero .a,.hero .b{font-size:13.2vw}}
 </style>
 </head>
 <body>
