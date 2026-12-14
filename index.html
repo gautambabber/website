@@ -433,6 +433,14 @@ body{background-image:var(--grain)}
   .hero-frame{outline-offset:-6px}
 }
 
+.work.tight{margin-top:clamp(24px,3.5vw,40px)}
+.ring{margin-top:clamp(52px,7vw,88px)}
+.ladder.two{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px}
+.ladder.two .rung{padding:clamp(24px,3vw,34px)}
+.ladder.two .rung h3{font-size:clamp(1.6rem,2.6vw,2rem)}
+.ladder.two .rung p{font-size:1.06rem}
+.rung .ticks{margin-block:2px 8px}
+@media (max-width:900px){.ladder.two{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -502,32 +510,10 @@ body{background-image:var(--grain)}
   <div class="wrap">
     <header class="sec-head">
       <p class="tab">For you</p>
-      <h2 class="h2">Three ways into the ring.</h2>
-      <p class="lede">Two of them are free. Pick the one that feels possible today.</p>
+      <h2 class="h2">Then comes the rematch.</h2>
+      <p class="lede">Getting sober doesn’t fix everything else. It means you’re awake for it. This is what we work on.</p>
     </header>
-    <div class="ladder">
-      <article class="rung card">
-        <div class="rung-top"><span class="rung-kind">Just listen</span><span class="price">Free</span></div>
-        <h3>Join the men’s group</h3>
-        <p>In Brothers We Trust is a WhatsApp group of 130+ men in recovery. Read along. Speak when you’re ready.</p>
-        <a class="btn btn-ghost" href="https://chat.whatsapp.com/BQiTkYGaPMz2WXcrUVEdHT?mode=gi_t" target="_blank" rel="noopener">Join the group</a>
-      </article>
-      <article class="rung card is-main cornered">
-        <div class="rung-top"><span class="rung-kind">Just talk · Start here</span><span class="price">Free</span></div>
-        <h3>Have a first chat</h3>
-        <p>Tell me where you are and what you need. One line on WhatsApp is enough, and there’s no commitment after.</p>
-        <a class="btn" data-wa="you" href="https://wa.me/918591091827?text=Hi%20Gautam%2C%20I%27d%20like%20a%20free%20first%20chat%20about%20my%20recovery." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M9 8.6c0 3 2.4 5.6 5.6 6"/></svg>WhatsApp me</a>
-      </article>
-      <article class="rung card">
-        <div class="rung-top"><span class="rung-kind">Do the work</span><span class="price">Fits your budget</span></div>
-        <h3>One-to-one coaching</h3>
-        <p>A regular session, a plan built around your triggers and your goals, and contact between sessions.</p>
-        <a class="btn btn-ghost" data-wa="coaching" href="https://wa.me/918591091827?text=Hi%20Gautam%2C%20I%27d%20like%20to%20know%20more%20about%20one-to-one%20coaching." target="_blank" rel="noopener">Ask about coaching</a>
-      </article>
-    </div>
-    <div class="work">
-      <p class="eyebrow">What we work on</p>
-      <h3 class="work-title">Then comes the rematch.</h3>
+    <div class="work tight">
       <ul class="rows">
         <li><h4>Cravings</h4><p>A plan for the minute one lands, and someone to message when it does.</p></li>
         <li><h4>Anger &amp; anxiety</h4><p>Shame and the low days too. Practical ways to steady yourself without the old answer.</p></li>
@@ -535,6 +521,31 @@ body{background-image:var(--grain)}
         <li><h4>Home</h4><p>Marriage, parents, kids. Trust comes back slowly. We make the slow part count.</p></li>
         <li><h4>What now?</h4><p>Habits, purpose, direction. A life you’d want to stay sober for.</p></li>
       </ul>
+    </div>
+    <div class="ring">
+      <header class="sec-head">
+        <h2 class="h2">Get into the ring.</h2>
+        <p class="lede">Go straight to coaching, or start with a free chat. Both begin with one WhatsApp message.</p>
+      </header>
+      <div class="ladder two">
+        <article class="rung card is-main cornered">
+          <div class="rung-top"><span class="rung-kind">Do the work</span><span class="price">Fits your budget</span></div>
+          <h3>One-to-one coaching</h3>
+          <p>We work to a plan built around your triggers and your goals, and I stay with you between sessions.</p>
+          <ul class="ticks">
+            <li>A regular session, by phone or video</li>
+            <li>A plan built around your triggers and your goals</li>
+            <li>Messages between sessions, for the hard days</li>
+          </ul>
+          <a class="btn" data-wa="coaching" href="https://wa.me/918591091827?text=Hi%20Gautam%2C%20I%27d%20like%20to%20know%20more%20about%20one-to-one%20coaching." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M9 8.6c0 3 2.4 5.6 5.6 6"/></svg>Ask about coaching</a>
+        </article>
+        <article class="rung card">
+          <div class="rung-top"><span class="rung-kind">Just talk</span><span class="price">Free</span></div>
+          <h3>Have a first chat</h3>
+          <p>Not sure yet? Tell me where you are and what you need. One line on WhatsApp is enough, and there’s no commitment after.</p>
+          <a class="btn" data-wa="you" href="https://wa.me/918591091827?text=Hi%20Gautam%2C%20I%27d%20like%20a%20free%20first%20chat%20about%20my%20recovery." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.5L3.5 20.5l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6Z"/><path d="M9 8.6c0 3 2.4 5.6 5.6 6"/></svg>WhatsApp me</a>
+        </article>
+      </div>
     </div>
   </div>
 </section>
